@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<!-- saved from url=(0043)file:///C:/xampp/htdocs/Aura360/4index.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<title>Aura 360</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial;
+  background:#0f0f1a;
+  color:white;
+}
+
+/* NAV */
+nav a{
+  margin:10px;
+  color:white;
+  text-decoration:none;
+  transition:0.3s;
+}
+nav a:hover{
+  color:#b26bff;
+  text-shadow:0 0 10px #b26bff;
+}
+
+/* HERO BUTTON ANIMATION */
+.btn{
+  margin-top:20px;
+  padding:12px 25px;
+  background:#b26bff;
+  color:white;
+  border:none;
+  border-radius:25px;
+  cursor:pointer;
+  animation:pulse 1.5s infinite;
+  transition:0.3s;
+}
+.btn:hover{
+  transform:scale(1.1);
+  box-shadow:0 0 20px #b26bff;
+}
+
+@keyframes pulse{
+  0%{box-shadow:0 0 5px #b26bff;}
+  50%{box-shadow:0 0 20px #b26bff;}
+  100%{box-shadow:0 0 5px #b26bff;}
+}
+
+/* CARD */
+.card{
+  background:#1a1a2e;
+  padding:20px;
+  border-radius:10px;
+  width:250px;
+  transition:0.3s;
+}
+.card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 0 20px #b26bff;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header style="display:flex; justify-content:space-between; align-items:center; padding:15px 25px; background:#1a1a2e;">
+
+  <div style="display:flex; align-items:center; gap:10px;">
+    <img src="file:///C:/xampp/htdocs/Aura360/logo.png" style="height:50px;">
+    <h2 style="color:#b26bff;">Aura 360</h2>
+  </div>
+
+  <nav>
+    <a href="file:///C:/xampp/htdocs/Aura360/4index.html#home">Home</a>
+    <a href="file:///C:/xampp/htdocs/Aura360/4index.html#services">Services</a>
+    <a href="file:///C:/xampp/htdocs/Aura360/4index.html#about">About</a>
+    <a href="file:///C:/xampp/htdocs/Aura360/4index.html#contact">Contact</a>
+  </nav>
+
+</header>
+
+<!-- HERO -->
+<section id="home" style="padding:120px; text-align:center; background:linear-gradient(45deg,#7c3aed,#1a1a2e);">
+
+  <h1>Grow Your Business Online</h1>
+
+  <p style="max-width:700px; margin:auto;">
+    Aura 360 provides Digital Marketing, Meta Ads, Website Development &amp; Social Media Growth services.
+  </p>
+
+  <button class="btn" onclick="openPopup()">Get Started</button>
+
+</section>
+
+<!-- SERVICES -->
+<section id="services" style="padding:60px; text-align:center; background:#111;">
+
+  <h2>Our Services</h2>
+
+  <div style="display:flex; justify-content:center; flex-wrap:wrap; gap:20px; margin-top:20px;">
+
+    <div class="card">
+      <h3>Meta Ads</h3>
+      <p>High converting Facebook &amp; Instagram ads.</p>
+    </div>
+
+    <div class="card">
+      <h3>Website Development</h3>
+      <p>Modern, responsive &amp; fast websites.</p>
+    </div>
+
+    <div class="card">
+      <h3>Social Media</h3>
+      <p>Grow Instagram &amp; Facebook pages organically.</p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ABOUT -->
+<section id="about" style="padding:60px; text-align:center;">
+
+  <h2>About Aura 360</h2>
+
+  <p style="max-width:800px; margin:auto;">
+    We are a digital marketing agency helping brands grow online with powerful strategies and modern design.
+  </p>
+
+</section>
+
+<!-- CONTACT (ORDER FIXED AS YOU SAID) -->
+<section id="contact" style="padding:60px; text-align:center; background:#111;">
+
+  <h2>Contact Details</h2>
+
+  <!-- OWNER FIRST -->
+  <p><b>Owner:</b> Neeraj Singh Rawat</p>
+
+  <!-- PHONE -->
+  <p>📞 7413825666</p>
+
+  <!-- EMAIL -->
+  <p>✉️ Neerajsinghrawat05@gmail.com</p>
+
+  <!-- ADDRESS -->
+  <p>📍 859 Jhalan Gram, Malviya Nagar, Jaipur</p>
+
+  <!-- MAP LAST -->
+  <iframe src="./Aura 360_files/maps.html" width="100%" height="250" style="border:0; border-radius:10px; margin-top:20px;">
+  </iframe>
+
+</section>
+
+<!-- POPUP FORM -->
+<div id="popup" style="display: none; position: fixed; top: 0px; left: 0px; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.8);">
+
+  <div style="background:white; color:black; width:320px; margin:8% auto; padding:20px; border-radius:10px;">
+
+    <h3>Get Started</h3>
+
+    <input placeholder="Name" style="width:100%; padding:10px; margin:5px;">
+    <input placeholder="Email" style="width:100%; padding:10px; margin:5px;">
+    <textarea placeholder="Message" style="width:100%; padding:10px; margin:5px;"></textarea>
+
+    <button style="background:#b26bff; color:white; padding:10px; border:none; width:100%;">
+      Send
+    </button>
+
+    <br><br>
+
+    <button onclick="closePopup()" style="width:100%; padding:8px;">
+      Close
+    </button>
+
+  </div>
+</div>
+
+<!-- SCRIPT -->
+<script>
+function openPopup(){
+  document.getElementById("popup").style.display="block";
+}
+
+function closePopup(){
+  document.getElementById("popup").style.display="none";
+}
+</script>
+
+
+</body></html>
